@@ -1,0 +1,28 @@
+div {
+  text-align: center;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+.margin {
+  border: 2px dashed gray;
+  padding: 20px;
+}
+
+.border {
+  background-color: green;
+  color: white;
+  padding: 20px;
+}
+
+.padding {
+  background-color: gainsboro;
+  color: black;
+  padding: 20px;
+}
+
+.content {
+  border: 1px dashed gray;
+  padding: 20px;
+  background-color: #eeeeee;
+}
